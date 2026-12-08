@@ -1,0 +1,40 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile & Wallet",
+      "description": "User profile, avatar customization, and bakery coin wallet.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128 },
+        "email": { "type": "string", "format": "email", "maxLength": 128 },
+        "displayName": { "type": "string", "maxLength": 64 },
+        "avatar": {
+          "type": "object",
+          "properties": {
+            "hat": { "type": "string", "maxLength": 32 },
+            "expression": { "type": "string", "maxLength": 32 },
+            "background": { "type": "string", "maxLength": 32 },
+            "accessory": { "type": "string", "maxLength": 32 }
+          }
+        },
+        "wallet": {
+          "type": "object",
+          "properties": {
+            "gold": { "type": "number" },
+            "silver": { "type": "number" },
+            "bronze": { "type": "number" },
+            "winStreak": { "type": "number" }
+          }
+        },
+        "updatedAt": { "type": "timestamp" }
+      },
+      "required": ["uid", "email", "displayName", "wallet", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "User" },
+      "description": "User profile and coin wallet document."
+    }
+  }
+}

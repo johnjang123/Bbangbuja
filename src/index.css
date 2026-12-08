@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@layer base {
+  button:focus,
+  [role="button"]:focus,
+  [tabindex]:not([tabindex="-1"]):focus {
+    outline: 2px solid #f59e0b;
+    outline-offset: 2px;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "빵부자",
+  "description": "🥖 빵부자 - 3인용 보난자 카드게임! 대화형 AI 제빵사들과 협상, 거래, 기부하며 아바타를 사고 파는 꿀잼 제빵 생태계!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
